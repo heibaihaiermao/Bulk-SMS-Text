@@ -1,80 +1,69 @@
-# GroupText — Native Android
+The prototype js and css can be find in https://github.com/heibaihaiermao/Bulk-SMS-Text/commit/6399d3d1914aa907432a0695c1e262d91dfb6a9b
 
-> Organize once. Select your audience. Write once. Send privately.
+Review the prototype first. If needed, refer to screenshots below.
 
-GroupText is a local-first Android utility. Each recipient receives a separate one-to-one SMS through the device's carrier service.
+Contacts Screen and the secondary screens
 
-## Product source of truth
+<img width="664" height="1390" alt="image" src="https://github.com/user-attachments/assets/a21d3e05-30bc-45ea-9546-4b47863fcaf2" />
+<img width="718" height="1496" alt="image" src="https://github.com/user-attachments/assets/c7ca4d44-70d0-4b1a-80fa-044c0f7489aa" />
+<img width="692" height="1480" alt="image" src="https://github.com/user-attachments/assets/e8221800-2e7d-4aea-8627-2242794ed552" />
+<img width="710" height="1472" alt="image" src="https://github.com/user-attachments/assets/ddd5a688-bad5-4303-b8e9-b79364cb6cf1" />
+<img width="716" height="1488" alt="image" src="https://github.com/user-attachments/assets/ab045a34-669f-4cf5-b91c-6d32b4cd37f5" />
+<img width="718" height="1484" alt="image" src="https://github.com/user-attachments/assets/1030a11b-74b6-4474-9158-b9614529a4fb" />
+<img width="708" height="1486" alt="image" src="https://github.com/user-attachments/assets/1fcc296c-bb9e-461a-a838-43a31520b3ce" />
+<img width="708" height="1468" alt="image" src="https://github.com/user-attachments/assets/99f203fe-ca49-4a9e-8ffc-7a20da3effaa" />
 
-Implementation must follow this order:
+---
 
-1. GroupText PRD v0.4 — approved product behaviour and acceptance criteria.
-2. GroupText ADR Register v1.0 — accepted product and solution direction.
-3. Software Architecture v0.2 — implementation architecture for open technical choices.
-4. HTML Prototype Feedback 04 — visual and interaction reference only.
+Groups Screen and Secondary Screens
 
-Do not broaden or redesign the approved product scope. No account, cloud sync, external messaging backend, incoming SMS inbox, MMS, marketing automation, or replacement SMS client is introduced by this scaffold.
+<img width="698" height="1488" alt="image" src="https://github.com/user-attachments/assets/17bd6783-645a-429f-a117-a7abd826b195" />
+<img width="706" height="1482" alt="image" src="https://github.com/user-attachments/assets/328ebcb1-2434-4a45-bfda-096ad32e7de9" />
+<img width="710" height="1486" alt="image" src="https://github.com/user-attachments/assets/92986028-5e20-4bd1-8bb0-3f8b3828d587" />
+<img width="726" height="1484" alt="image" src="https://github.com/user-attachments/assets/6357fe7e-5ad2-43c8-ac40-057e471d5c48" />
 
-## Current status
+---
 
-- Phase 0: complete (as confirmed by the product owner).
-- Phase 1: in progress — app shell and persistence foundation.
-- Repository: initially empty; this scaffold establishes the native Android project.
-- Current code includes the single-activity Compose shell, four primary destinations, independent top-level navigation stacks, fixed Back / Settings controls, the approved wave header, light-only tokens, Room, Preferences DataStore, Hilt, repository interfaces, and a test baseline.
-- Feature screens are intentionally non-functional placeholders. Contacts/groups are Phase 2; composition/audience is Phase 3; templates/imports are Phase 4; review/SIM preferences are Phase 5; sending is Phase 6.
+Templates Screen and Secondary Screens
 
-## Technical baseline (pinned)
+The search bar and the create template button should swap their position <img width="688" height="1500" alt="image" src="https://github.com/user-attachments/assets/e2b15607-f358-405b-987c-9cc818ba3d7f" />
 
-- Kotlin 2.4.10
-- Android Gradle Plugin 9.5.3
-- Gradle 9.6.0
-- Jetpack Compose BOM 2026.12.00
-- Navigation 3 stable 1.2.2
-- Room 2.8.5
-- Preferences DataStore 1.3.0
-- Hilt 2.61
-- KSP 2.3.15
-- Compile / target SDK 36
+<img width="716" height="1490" alt="image" src="https://github.com/user-attachments/assets/6a3fc538-24fd-431b-b0e9-970c9e910fa1" />
 
-Two values are explicitly provisional until the product owner confirms the release identity and support matrix:
+---
 
-- `applicationId` / namespace: `com.heibaihaiermao.grouptext`
-- `minSdk`: 26
+New Messages Screen
 
-Do not publish a release build until the application ID and minimum Android version are confirmed. The SMS proof of concept on the owner's Samsung device remains evidence for that tested configuration only; the production `SmsGateway`, SIM selection, callback handling, and cross-device reliability are not implemented in Phase 1.
+<img width="722" height="1474" alt="image" src="https://github.com/user-attachments/assets/fc44c53f-b935-44c0-ab96-2a56ad5913eb" />
 
-## Build requirements
+Saved Template sub screen
 
-- Android Studio with Android SDK Platform 36 and Build Tools installed.
-- JDK 17 or later (Android Studio's bundled JBR is suitable).
-- Internet access for the first Gradle sync so Gradle and dependencies can be downloaded.
+<img width="716" height="1494" alt="image" src="https://github.com/user-attachments/assets/0b6da445-9e6c-40f5-a2f2-ced668ea4094" />
 
-Windows PowerShell:
+Select Audience Secondary Screen
 
-```powershell
-.\gradlew.bat :app:assembleDebug
-.\gradlew.bat :app:testDebugUnitTest
-.\gradlew.bat :app:lintDebug
-```
+<img width="700" height="1492" alt="image" src="https://github.com/user-attachments/assets/c2e5b8c0-db0d-4bc9-84ed-cd4dffc746ef" />
 
-macOS / Linux:
+<img width="728" height="1484" alt="image" src="https://github.com/user-attachments/assets/6476ba50-04d5-4866-a29f-b57ff0473310" />
 
-```bash
-./gradlew :app:assembleDebug
-./gradlew :app:testDebugUnitTest
-./gradlew :app:lintDebug
-```
+<img width="724" height="1488" alt="image" src="https://github.com/user-attachments/assets/19a77a2e-bed1-4fe0-9efb-493fdf53cb9d" />
 
-Install the debug APK at `app/build/outputs/apk/debug/app-debug.apk`. No SMS permission is declared in this Phase 1 shell.
+<img width="716" height="1480" alt="image" src="https://github.com/user-attachments/assets/df61e05a-495e-4764-92b9-c795fd31837b" />
 
-## Phase 1 boundaries
+<img width="686" height="1468" alt="image" src="https://github.com/user-attachments/assets/8ccd6524-79d0-4f38-a880-a542b386fbfa" />
 
-The app opens on New Message. Bottom navigation provides New Message, Contacts, Groups, and Templates. Each top-level destination has its own Navigation 3 back stack. The top-right Settings control is fixed above scrolling content; the Back control appears on nested routes and returns to the route that opened them.
+Review and Confirm sub screen
 
-The exact prototype wave SVG is preserved in `app/src/main/assets/top-wave.svg`; a high-resolution local PNG rendering is used by Compose so the production UI does not rely on WebView or a remote asset.
+<img width="700" height="1482" alt="image" src="https://github.com/user-attachments/assets/d4fd4fc9-3e6f-44c2-8e87-1917e62ad8cd" />
 
-The Room `database_metadata` table is only a schema bootstrap marker. It stores no contact, group, template, audience, or message data. Replace/extend it through explicit Room migrations when feature entities are introduced. User preferences use DataStore, not Room.
+<img width="716" height="1466" alt="image" src="https://github.com/user-attachments/assets/05b1e1cb-b73f-4f04-8cba-a56292050e7c" />
 
-## Privacy and scope
+<img width="698" height="1486" alt="image" src="https://github.com/user-attachments/assets/79735ac4-00de-47cf-b111-ea226ffc68d7" />
 
-No network permission, analytics, ads, or remote logging SDK is included. Never log names, phone numbers, CSV row contents, message bodies, or SIM identifiers. Direct SMS dispatch is not part of this phase.
+Recent Sends
+
+<img width="702" height="1482" alt="image" src="https://github.com/user-attachments/assets/58f8fd9d-17ae-45d1-a3ed-a774070ec261" />
+
+<img width="704" height="1484" alt="image" src="https://github.com/user-attachments/assets/a5bbbe18-5768-4730-b051-f0b876d85a0b" />
+
+<img width="698" height="1488" alt="image" src="https://github.com/user-attachments/assets/8ec79707-2419-40ab-bd68-345eac75136f" />
